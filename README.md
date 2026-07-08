@@ -102,5 +102,5 @@ Sunway University
 
 ## Connect with Me
 
-- LinkedIn: *(your LinkedIn URL)*
-- GitHub: https://github.com/<your_username>
+- LinkedIn: *[(your LinkedIn URL)](https://www.linkedin.com/in/friesen-tjou-jazernicky/)*
+- GitHub: https://github.com/Friesen77
